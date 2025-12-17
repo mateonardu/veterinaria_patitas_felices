@@ -41,6 +41,8 @@ CREATE TABLE historial_clinico (
     FOREIGN KEY (id_veterinario) REFERENCES veterinarios(id)
 );
 
+
+
 INSERT INTO duenos (nombre, apellido, telefono, direccion) VALUES
 ('Rodrigo', 'Diaz', '11-2345-6789', 'Juan Domingo Perón 742'),
 ('Maria', 'Gomez', '11-9876-5432', 'Pedernera 123'),
